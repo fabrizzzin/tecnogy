@@ -1,0 +1,26 @@
+.hero {
+  text-align: center;
+  padding: 60px 10px;
+  background: white;
+  border-radius: 12px;
+  margin-top: 35px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.hero h2 {
+  font-size: 2rem;
+  color: #003f9e;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  font-size: 1.1rem;
+  color: #444;
+}
+
+.hero__img {
+  width: 320px;
+  border-radius: 12px;
+  margin-top: 25px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.2);
+}

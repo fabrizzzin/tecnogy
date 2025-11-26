@@ -1,0 +1,19 @@
+mixin navMenu(titulo)
+  h1.header__title= titulo
+  nav.nav
+    a.nav__link(href="#inicio") Inicio
+    a.nav__link(href="#servicios") Servicios
+    a.nav__link(href="#equipo") Equipo
+    a.nav__link(href="#contacto") Contacto
+
+mixin table(headers, rows)
+  table.tabla
+    thead
+      tr
+        each h in headers
+          th= h
+    tbody
+      each row in rows
+        tr
+          each col in row
+            td= col

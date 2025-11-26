@@ -1,0 +1,43 @@
+extends layout.pug
+include mixins.pug
+
+block content
+  section#inicio.hero
+    h2.hero__title Innovación, Tecnología y Confianza
+    p.hero__text Somos especialistas en mantenimiento de equipos informáticos, instalación de redes, soporte técnico y soluciones tecnológicas para empresas y hogares.
+    img.hero__img(src="./media/mejore.jpg" alt="Equipo tecnológico moderno")
+
+  article#servicios.servicios
+    h2.servicios__title Nuestros Servicios
+    +table(
+      ["Servicio", "Descripción", "Precio Aproximado"],
+      [
+        ["🖥️ Mantenimiento de PCs", "Limpieza, optimización y reparación de equipos.", "$50 - $150"],
+        ["🔧 Soporte Técnico", "Soluciones rápidas y efectivas.", "$40 / hora"],
+        ["🌐 Redes e Internet", "Instalación y diagnóstico de redes.", "$30 - $100"],
+        ["☁️ Soluciones Tecnológicas", "Implementación de software.", "$60 - $200"]
+      ]
+    )
+
+  article#equipo.equipo
+    h2.equipo__title Nuestro Equipo
+    +table( 
+      ["Nombre", "Cargo", "Experiencia"],
+      [
+        ["Carlos Fernández", "Técnico Senior", "10 años"],
+        ["Maria López", "Especialista en Software", "8 años"],
+        ["Jorge Martínez", "Soporte Técnico", "5 años"],
+        ["Ana Gómez", "Administrativa", "6 años"]
+      ]
+    )
+
+  article#contacto.contacto
+    h2.contacto__title Contáctanos
+    p.contacto__text ¿Necesitas asistencia o una cotización? Estamos aquí para ayudarte.
+    button.contacto__btn Enviar mensaje
+
+  aside.aside
+    h3 📰 Novedades Tecnológicas
+    p Descubre avances en hardware, IA y ciberseguridad.
+    img(src="./media/robot.jpg" alt="Noticias tecnológicas" style="width:100%;border-radius:8px;margin-top:10px;")
+    p En Empresa Tecnology FG nos mantenemos a la vanguardia para ofrecerte soluciones eficientes.

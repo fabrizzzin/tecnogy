@@ -1,0 +1,18 @@
+doctype html
+html(lang="en")
+  head
+    meta(charset="UTF-8")
+    meta(name="viewport", content="width=device-width, initial-scale=1.0")
+    title Empresa Tecnology FG
+    link(rel="stylesheet", href="./sass/style.css")
+  body
+    include mixins.pug
+
+    header.header
+      +navMenu("Empresa Tecnology FG")
+
+    main.container
+      block content
+
+    footer.footer
+      p © 2025 Empresa Tecnology FG — Innovando tu mundo digital

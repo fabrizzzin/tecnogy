@@ -1,0 +1,126 @@
+/* ------------------------------
+   CONFIGURACIÓN GENERAL
+------------------------------ */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #f0f4ff; /* azul muy suave */
+  color: #333;
+  margin: 0;
+  padding: 0;
+  line-height: 1.6;
+}
+
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* ------------------------------
+   HEADER PROFESIONAL
+------------------------------ */
+.header {
+  background: linear-gradient(135deg, #005fcc, #0080ff);
+  color: white;
+  padding: 25px 0;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  border-bottom: 4px solid #003f9e;
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 2.2rem;
+  font-weight: 700;
+}
+
+.nav {
+  margin-top: 15px;
+}
+
+.nav__link {
+  color: white;
+  margin: 0 10px;
+  text-decoration: none;
+  font-weight: 500;
+  padding: 5px 10px;
+  border-radius: 5px;
+  transition: 0.3s;
+}
+
+.nav__link:hover {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+/* ------------------------------
+   HERO MODERNO
+------------------------------ */
+.hero {
+  text-align: center;
+  padding: 60px 10px;
+  background: white;
+  border-radius: 12px;
+  margin-top: 35px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.hero h2 {
+  font-size: 2rem;
+  color: #003f9e;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  font-size: 1.1rem;
+  color: #444;
+}
+
+.hero__img {
+  width: 320px;
+  border-radius: 12px;
+  margin-top: 25px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.2);
+}
+
+/* ------------------------------
+   TABLAS ESTILO CORPORATIVO
+------------------------------ */
+.tabla {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 30px;
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 255, 0.1);
+}
+
+.tabla th,
+.tabla td {
+  padding: 14px 12px;
+  border-bottom: 1px solid #e3e8f0;
+}
+
+.tabla th {
+  background: #005fcc;
+  color: white;
+  text-transform: uppercase;
+  font-size: 0.95rem;
+}
+
+.tabla tr:hover {
+  background: #eef5ff;
+}
+
+/* ------------------------------
+   FOOTER PREMIUM
+------------------------------ */
+.footer {
+  text-align: center;
+  padding: 25px;
+  background: linear-gradient(135deg, #003f9e, #005fcc);
+  color: white;
+  font-size: 0.95rem;
+  margin-top: 50px;
+  box-shadow: 0 -4px 12px rgba(0, 0, 0, 0.15);
+}
